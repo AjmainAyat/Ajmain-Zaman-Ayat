@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajmain Zaman Ayat / Portfolio</title>
+  <!-- SEO & Keywords Meta Tags -->
+  <meta name="description" content="Official portfolio of Ajmain Zaman Ayat — Professional Web Designer, Full-Stack Web Developer, and Creative Graphic Designer specializing in modern websites, UI/UX, and branding." />
+  <meta name="keywords" content="Ajmain Zaman Ayat, Ajmain Zaman Ayat Portfolio, Ayat Portfolio, Web Designer, Web Developer, Full-Stack Web Developer, Frontend Developer, Graphic Designer, UI UX Designer, Website Design, Responsive Web Design, Creative Designer, Brand Identity Designer, Logo Design, Poster Design, Social Media Banner Design, HTML5, CSS3, JavaScript, Laravel Developer, E-Commerce Website Developer, Freelance Web Designer, Freelance Graphic Designer, Portfolio Website" />
+  <meta name="author" content="Ajmain Zaman Ayat" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Social Media Link Preview (Open Graph) -->
+  <meta property="og:title" content="Ajmain Zaman Ayat / Portfolio" />
+  <meta property="og:description" content="Explore Web Design, Web Development, and Graphic Design projects crafted by Ajmain Zaman Ayat." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header>
+    <a href="index.html" class="logo">
+      <div class="logo-icon">A</div>
+      Ajmain Zaman Ayat <span>/ Portfolio</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About & Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+  </header>
+
+  <main>
+    <div class="section-header reveal">
+      <span class="badge">Let's Collaborate</span>
+      <h2>Get In <span class="gradient-text">Touch</span></h2>
+      <p>Have a website, graphic design, or branding project in mind? Click any platform below to connect directly.</p>
+    </div>
+
+    <!-- Standard Animated Photo Showcase (Ayat1.jpg) -->
+    <div class="photo-showcase-wrapper reveal">
+      <div class="photo-frame">
+        <div class="photo-inner">
+          <img
+            src="Ayat1.jpg"
+            alt="Ajmain Zaman Ayat Connect"
+            onerror="this.style.display='none'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<div style=\'text-align:center;padding:2rem;color:#94a3b8;\'><i class=\'fa-solid fa-camera-retro\' style=\'font-size:3rem;color:#00f2fe;margin-bottom:0.8rem;display:block;\'></i><strong>Ayat1.jpg</strong><br><small>Place Ayat1.jpg in the folder to display photo</small></div>';"
+          />
+          <div class="photo-caption">
+            <span>Let's Work Together</span>
+            <small>Ajmain Zaman Ayat</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-grid reveal">
+      <!-- Direct Clickable Social & Contact Cards -->
+      <div>
+        <a href="https://wa.me/8801410964060" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <h4>WhatsApp & Phone</h4>
+            <small style="color: var(--text-muted);">+880 1410-964060 (Click to Chat)</small>
+          </div>
+        </a>
+
+        <a href="https://t.me/+8801410964060" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-brands fa-telegram"></i>
+          <div>
+            <h4>Telegram</h4>
+            <small style="color: var(--text-muted);">01410964060 (Direct Message)</small>
+          </div>
+        </a>
+
+        <a href="mailto:ajmainzaman1@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <h4>Gmail</h4>
+            <small style="color: var(--text-muted);">ajmainzaman1@gmail.com</small>
+          </div>
+        </a>
+
+        <a href="https://www.facebook.com/share/1AF7nkCxB1/" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-brands fa-facebook-f"></i>
+          <div>
+            <h4>Facebook</h4>
+            <small style="color: var(--text-muted);">Ajmain Zaman Ayat (Open Profile)</small>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/ajmain_zaman___ayat" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-brands fa-instagram"></i>
+          <div>
+            <h4>Instagram</h4>
+            <small style="color: var(--text-muted);">@ajmain_zaman___ayat</small>
+          </div>
+        </a>
+      </div>
+
+      <!-- Direct WhatsApp Project Inquiry Form -->
+      <div class="card">
+        <h3 style="margin-bottom: 0.5rem;">Send a Quick Project Brief</h3>
+        <p style="margin-bottom: 1.5rem;">Fill out the details below to start an instant conversation on WhatsApp.</p>
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" id="senderName" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="text" id="senderService" placeholder="Service Needed (e.g. Web Design, Website, Logo)" required />
+          </div>
+          <div class="form-group">
+            <textarea id="senderMessage" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/share/1AF7nkCxB1/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/ajmain_zaman___ayat" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/8801410964060" target="_blank" rel="noopener noreferrer" class="social-btn" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://t.me/+8801410964060" target="_blank" rel="noopener noreferrer" class="social-btn" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+      <a href="mailto:ajmainzaman1@gmail.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="Gmail"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; 2026 <strong>Ajmain Zaman Ayat Portfolio</strong> | Designed & Developed by <strong>Ajmain Zaman Ayat</strong>. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
